@@ -49,6 +49,17 @@
 
 <!-- OXYLABS-BANNER-END -->
 
+## ⭐ Featured: Blotato
+
+<p align="center">
+  <a href="https://blotato.com/?ref=chrisl9"><img src=".github/assets/blotato-homepage-screenshot.png" alt="Blotato social media publishing API and MCP for AI agents" width="100%"></a>
+</p>
+
+**[🚀 Try Blotato](https://blotato.com/?ref=chrisl9)**<br>
+**#1 unified social media API + MCP.** Connect your AI agent to 9+ networks to create, schedule, and publish posts, reply to comments, manage DMs, and fetch analytics.
+
+[See the sponsored Blotato workflows](#blotato-social-media-api-and-mcp)
+
 <!-- APIMESA-FEATURED-START -->
 ## ⭐ Featured: APIMesa
 
@@ -88,6 +99,19 @@ This collection contains **3,268 ready-to-use social media scraping APIs** that 
 - 🚀 **Automation** - Automate social media data collection workflows and integrate with your applications
 
 **Each API is production-ready** - simply integrate it into your application and start building. No need to build scrapers from scratch or maintain complex infrastructure. Focus on what matters: creating amazing applications that solve real problems.
+
+---
+
+## Blotato Social Media API and MCP
+
+**Sponsored.** Use the APIs in this directory to research public trends, then use Blotato to act on that research from your connected accounts. For example, turn a trend into an original Reel, queue it for an exact time, and send a research checklist by DM when someone comments with your keyword. Connect Claude or Codex through MCP for a no-code workflow, or use the REST API from your app. Comment and DM features cover Instagram and Facebook. Analytics coverage varies by network.
+
+| Try a Blotato skill | What you’ll verify |
+| --- | --- |
+| [Schedule a Reel based on your research](./skills/blotato/README.md#schedule-a-finished-clip) | The right clip and caption appear in the queue for the time you approved. |
+| [Set up Instagram comment-to-DM](./skills/blotato/README.md#set-up-instagram-comment-to-dm) | A matching test comment receives your research checklist. |
+
+[Open both skills](./skills/blotato/) · [Run the full project](./skills/blotato/project.md) · [Explore Blotato’s API and MCP](https://www.blotato.com/social-media-scheduler?ref=chrisl9)
 
 ---
 
