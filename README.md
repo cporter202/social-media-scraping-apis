@@ -7,6 +7,8 @@
 
 **The most comprehensive collection of social media scraping APIs on GitHub** - 3,268 ready-to-use APIs for scraping and extracting data from social media platforms.
 
+<sub>Disclosure: Some links in this repo are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.</sub>
+
 ---
 
 ### 📊 Repository Stats
