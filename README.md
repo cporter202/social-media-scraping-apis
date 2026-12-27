@@ -75,6 +75,12 @@
 
 <!-- APIMESA-FEATURED-END -->
 
+## Featured: ShortVid API
+
+| API Name | Description |
+|----------|-------------|
+| [ShortVid API](https://shortvidapi.com) | Real-time REST & Remote MCP API for public TikTok and Instagram Reels data, plus automated JSON / `.SRT` / `.VTT` short-video subtitle generation (`POST /v1/subtitles/generate`). Pay-as-you-go packs start at $9 (non-expiring credits, $0.08–$0.20 per 1,000 videos, $0 charge on errors or empty results) with 1,500 free trial credits and keyless Base USDC x402 support; docs at [shortvidapi.com/docs](https://shortvidapi.com/docs) and [OpenAPI](https://api.shortvidapi.com/openapi.json). |
+
 ## 📊 Collection Statistics
 
 | Metric | Count |
